@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySync - Student Productivity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h1>StudySync.</h1>
+        <p class="tagline">Your academic companion</p>
+
+        <nav>
+            <a href="#dashboard" class="active">🏠 Dashboard</a>
+            <a href="#tasks">✅ My Tasks</a>
+            <a href="#timetable">📅 Timetable</a>
+            <a href="#focus">⏱ Focus Timer</a>
+            <a href="notes.html">📝 My Notes</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Stay focused. Keep growing.</p>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <section id="dashboard">
+            <div class="topbar">
+                <div>
+                    <h2>Good day, Student! 👋</h2>
+                    <p>Let's make today productive.</p>
+                </div>
+                <div class="date" id="today-date"></div>
+            </div>
+
+            <!-- Summary Cards -->
+            <div class="stats">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2 id="total-tasks">0</h2>
+                    <span>Tasks added</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed Tasks</p>
+                    <h2 id="completed-tasks">0</h2>
+                    <span>Tasks finished</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending Tasks</p>
+                    <h2 id="pending-tasks">0</h2>
+                    <span>Tasks remaining</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completion Rate</p>
+                    <h2 id="completion-rate">0%</h2>
+                    <span>Daily progress</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Tasks -->
+        <section class="section-card" id="tasks">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Tasks</h2>
+                    <p>Organize your academic activities.</p>
+                </div>
+            </div>
+
+            <form id="task-form">
+
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Enter your task..."
+                    required
+                >
+
+                <select id="task-subject">
+                    <option value="General">General</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="Programming">Programming</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="English">English</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <select id="task-priority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium" selected>Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <input type="date" id="task-date" required>
+
+                <button type="submit">+ Add Task</button>
+
+            </form>
+
+            <div class="task-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <div id="task-list">
+                <p class="empty">No tasks added yet.</p>
+            </div>
+
+        </section>
+
+        <!-- Timetable -->
+        <section class="section-card" id="timetable">
+
+            <h2>Study Timetable 📚</h2>
+            <p class="subtitle">Plan your daily study sessions.</p>
+
+            <form id="schedule-form">
+
+                <input type="text" id="schedule-subject"
+                    placeholder="Subject name" required>
+
+                <input type="time" id="schedule-time" required>
+
+                <button type="submit">Add Schedule</button>
+
+            </form>
+
+            <div id="schedule-list">
+                <p class="empty">No study sessions added.</p>
+            </div>
+
+        </section>
+
+        <!-- Pomodoro Timer -->
+        <section class="section-card focus-section" id="focus">
+
+            <h2>Focus Timer ⏱</h2>
+            <p class="subtitle">Stay focused and avoid distractions.</p>
+
+            <div class="timer" id="timer-display">25:00</div>
+
+            <div class="timer-buttons">
+                <button id="start-timer">Start</button>
+                <button id="pause-timer">Pause</button>
+                <button id="reset-timer">Reset</button>
+            </div>
+
+            <p class="focus-message" id="timer-message">
+                Time to focus on your studies!
+            </p>
+
+        </section>
+
+        <footer>
+            StudySync © 2026 | Student Productivity Manager
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
