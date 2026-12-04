@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySync - My Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="notes-container">
+
+    <a href="index.html" class="back-link">← Back to Dashboard</a>
+
+    <h1>My Study Notes 📝</h1>
+    <p class="subtitle">Write and save your important study notes.</p>
+
+    <section class="section-card">
+
+        <form id="notes-form">
+
+            <input type="text" id="note-title"
+                placeholder="Enter note title" required>
+
+            <textarea id="note-content"
+                placeholder="Write your study notes here..."
+                rows="7" required></textarea>
+
+            <button type="submit">Save Note</button>
+
+        </form>
+
+    </section>
+
+    <section class="section-card">
+        <h2>Saved Notes</h2>
+        <div id="notes-list">
+            <p class="empty">No notes saved yet.</p>
+        </div>
+    </section>
+
+</div>
+
+<script src="notes.js"></script>
+</body>
+</html>
